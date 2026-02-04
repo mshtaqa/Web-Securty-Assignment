@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الايرادات</title>
+    <link rel="stylesheet" href="Ayradat.css">
+    <link rel="stylesheet" href="listSersh.css">
+
+</head>
+<body>
+
+    
+
+ 
+<div class="popupN" id="pppN" style="background-color: #d4cffd;">
+    <button onclick="closepN()" class="x">&#10006</button>
+    <div class="wrapper" style="background-image: url('images/im1.jpg');">
+        <div class="inner">
+            <form action="">
+                <h3>بحث عن منتج</h3>
+                <div class="form-wrapper">
+                    <input type="text" class="form-control" placeholder="ابحث باسم المنتج" style="background-color: rgb(255, 255, 255);">
+                </div>
+                <table class="table_geed" style="width: 100%; background-color:burlywood ; border-radius: 5px;">
+                    <tr class="head_table">
+                        <td>المنتج</td>
+                        <td>المخزون منه</td>
+                        <td>المتاح</td>
+                    </tr>
+                    <tr style="background-color:aliceblue ;">
+                        <td>ارز</td>
+                        <td>50</td>
+                        <td>40</td>
+                    </tr>
+                    <hr>
+                </table>
+                <hr>
+                <div class="bu">
+                    <button  class="butt  b">تم</button>
+                </div>
+            </form>
+        </div>
+  </div>
+</div> 
+
+ 
+<div class="popupN popOpen" id="ppp" style="background-color: #d4cffd;">
+    <button onclick="closep()" class="x">&#10006</button>
+    <div class="wrapper" style="background-image: url('images/im1.jpg');">
+        <div class="inner">
+            <form action="">
+                <h3>اضافة حساب ايراد جديد</h3>
+                <div class="form-wrapper">
+                    <input type="text" class="form-control" placeholder="اسم الحساب">
+                    <hr>
+                    <input type="text" class="form-control" placeholder="الملاحظات">
+                    <hr>
+                </div>
+
+                    <b>سيتم خصم المصروفات من المخزن</b>
+                <hr>
+                <table  style="width: 100%;  border-radius: 5px;">
+                    <tr class="head_table">
+                        <td><button  style="width: 50px; height: 30px; border-radius: 7px; background-color: aqua;">الغاء</button></td>
+                        <td><button  style="width: 50px; height: 30px; border-radius: 7px; background-color: rgb(255, 104, 44);">حفظ</button></td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+</div> 
+<div class="divbody">
+            <header >
+                <table class="table" style="width: 100%; text-align: center;">
+                    <tr>
+                        <td style="text-align: right; width: 10%;"><img src="imges/sersh.jpg" alt="" onclick="popOpenN()" ></td>
+                        <td  style="width: 70%;"><b style="color: rgb(10, 2, 255); font-size: 25px;">الايرادات</b></td>
+                        <td><img src="imges/back@2x.png" alt="" onclick="closse();"></td>
+                    </tr>
+                </table>
+        </header>
+        <form action="" method="post">
+            <table class="table_geed">
+                <tr class="head_table">
+                    <td>حركة حسابات الايرادات</td>
+                    <td>تفاصيل الحركة</td>
+                </tr>
+            </table>
+
+
+            <table class="table_end" >
+                <tr class="head_table">
+                    <td>
+                        <label style="  color: rgb(255, 7, 7);" >اجمالي الايرادا</label>
+                    </td>
+                    <td>
+                        <input type="number" name="" id="" placeholder="0.00" class="resu">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <input type="submit"  onclick="popOpen()"  class="button_Add" value="➕">
+
+<script>
+    function popOpen(){
+        ppp.classList.add("open-popup");
+    }
+    function closep(){
+        ppp.classList.remove("open-popup");
+    }
+</script>
+<script>
+    function popOpenN(){
+        pppN.classList.add("openN-popup");
+    }
+    function closepN(){
+        pppN.classList.remove("openN-popup");
+    }
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+

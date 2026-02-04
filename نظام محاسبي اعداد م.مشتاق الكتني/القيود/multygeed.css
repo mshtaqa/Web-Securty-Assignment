@@ -1,0 +1,112 @@
+body{
+  margin: 0px;
+  background-color: rgb(189, 248, 249);
+}
+.form_sanadsarf{
+  width: 98%;border: #1a01ff 1px solid;
+  text-align: center;
+  margin: auto;
+  padding: 0px;
+  border-radius: 5px;
+  background-color: white;
+}
+header{
+  width: 100%;
+  color: rgb(1, 1, 255);
+  background-color: #1a01ff;
+  border-radius: 5px;
+  margin: 0px;
+  padding: 1px;
+
+}
+header img{
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  margin: 0px;
+  
+}
+.divbod{
+  padding-top: 10px;
+}
+.divbod .inputosf{
+  border-bottom:solid #1a01ff 1px;
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  margin-bottom:  10px;
+  text-align: center;
+  
+}
+.selectmon{
+  border: none;
+  margin-right: 10px;
+}
+
+  .inputosfbox{
+    border-bottom:solid #c1c1c5 1px;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    text-align: center;
+    margin-right: 20px;
+    width: 80%;text-align: center;
+  }
+  .form_sanadsarf .select_sanadsarf{
+    width: auto;
+    text-align: center;
+    padding: 4px;
+    border:#1a01ff  1px  solid;
+    border-radius: 7px;
+    margin: 5px;
+    border-bottom: #1a01ff 1px solid ;
+  }
+  .form_sanadsarf .inputte{
+    width: 40%;
+    padding: 4px;
+    border:#1a01ff 1px solid ;
+    border-radius: 7px;
+    margin: 5px;
+  }
+
+  .form_sanadsarf .label_sanadsarf{
+    margin-left: 5px;
+  }
+  .form_sanadsarf .lh label{
+    color: #1a01ff;
+    text-align: centers;
+    margin: auto;
+  
+  }
+  .form_sanadsarf .aleh label{
+    color: #ff14cc;
+    text-align: center;
+    margin: auto;
+  }
+
+   table{
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 7px;
+    color: white;
+    background-color: #1a01ff;
+  }  
+  .butal{
+    width: 35%;
+    color: rgb(17, 0, 255);
+    border-radius: 5px;
+     padding: 2px;
+      border: #1a01ff 1px solid;
+     font:bold 16px;
+     margin:5px 12px;
+
+  }
+  .butlh{
+    width: 35%;
+    color: rgb(255, 111, 0);
+    border-radius: 5px;
+    padding: 2px;
+    border: #1a01ff 1px solid;
+    font: bold 16px;
+    margin:5px 12px;
+  }

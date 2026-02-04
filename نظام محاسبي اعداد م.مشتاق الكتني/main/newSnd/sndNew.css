@@ -1,0 +1,122 @@
+
+body{
+  padding: 0px;
+  text-align: center;
+  align-content: center;
+}
+*{
+    text-align: center;
+    /* border-radius: 5px; */
+    
+}
+input , select{
+    border-radius: 5px;
+    border: #1a01ff solid 1px;
+}
+main {
+  width: 86%;
+  height: 95vh;
+  margin: 0px; padding: 0px;
+  display: grid;
+  place-items: center;
+  background-color: hsl(0deg, 0%, 98%);
+}
+
+dialog {
+  width: 98%;
+  /* height: 100vh; */
+  border: none;margin: 0px; padding: 0px;
+  border-radius: 8px;
+  /* padding: 24px 32px; */
+  box-shadow: 0 0 48px hsl(0deg, 0%, 0%, 0.1);
+}
+
+dialog::backdrop {
+  background-color: hsl(0deg, 0%, 0%, 0.3);
+}
+
+button {
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(45deg, hsl(218, 100%, 50%), hsl(187, 100%, 51%));
+  padding: 12px 24px;
+}
+.form_sanadsarf{
+    
+    background-color: whitesmoke;
+    border: #1a01ff 1px solid;
+    text-align: center;
+    /* margin: 0px;s */
+    height: 92vh;
+    /* margin-top: 10px; */
+    padding:  10px 50px 15px 50px;
+    border-radius: 5px;
+  }
+  .table_sanad{
+    padding: 5px;
+    /* width: 100%; */
+    border-radius: 7px;
+    color: white;
+    background-color: #1a01ff;
+  }  
+  .form_sanadsarf .span_sanadsarf{
+    text-align: right;
+  
+  }
+  .form_sanadsarf .p_sanadsarf{
+    color: rgb(1, 1, 255);
+    font:  18px bold 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+  }
+  dialog .form_sanadsarf .select_sanadsarf{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    /* width: 80%; */
+    padding: 4px;
+     border:1a01ff 0px 0px 1px 0px  solid;
+    border-radius: 10px;
+    margin: 5px;
+    border: none;
+    border-bottom: #1a01ff 1px solid ;
+  }
+  dialog .form_sanadsarf .inputte {
+    text-align: center;
+    /* width: 40%; */
+    color: #0e0b0d;
+    padding: 4px;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: #99999a 2px solid ;
+    border-radius: 10px;
+    margin: 5px;
+    background-color: white;
+
+  }
+  dialog .form_sanadsarf .label_sanadsarf{
+    margin-left: 5px;
+    
+  }
+  dialog .form_sanadsarf .lh .lhleb{
+    color: #1a01ff;
+    text-align: centers;
+    margin: auto;
+  
+  }
+  .div_chos_lh_or_aleh{
+    margin: 5px 5px 10px 5px;
+  }
+  .aleh {
+    color: #ff14cc;background-color: #0e0b0d;
+    text-align: center;
+    margin: auto;
+    margin-right: 16px;
+    font-size: 20px;
+  }
+  .but{
+    border-radius: 5px;
+    padding: 3px;
+    width: 40%;color: white; 
+  }

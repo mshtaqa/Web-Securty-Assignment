@@ -1,0 +1,239 @@
+
+.divbody{
+    border: #1a01ff 1px solid;
+    padding: 5px;
+    border-radius: 7px;
+    background-color: rgb(244, 234, 253);
+  }
+  header{
+      width: 100%;
+      color: rgb(4, 0, 253);
+      background-color: #3bfff8;
+      border-radius: 5px;
+      margin: 0px;
+      padding: 1px;
+    
+    }
+    header img{
+      width: 50px;
+      height: 50px;
+      border-radius: 25px;
+      margin: 0px;
+      
+    }
+    .table_geed,header .table_head{
+      margin-top: 10px;
+      width: 100%;
+      border-radius: 7px;
+      color: white;
+      background-color: #1a01ff;
+      text-align: center;
+    } 
+   
+     img{
+      width: 40px;
+      height: 40px;
+      border-radius: 20px;
+      margin: 0px;
+    }
+    
+.table input{
+    border-radius: 5px;
+    border-color: rgb(132, 189, 190);
+}
+ 
+     .inputosf{
+      border-bottom:solid #1a01ff 1px;
+      border-top: none;
+      border-right: none;
+      border-left: none;
+      margin-bottom:  10px;
+      text-align: center;
+      padding: 4px;
+      
+    }
+    /* .table_body{
+        margin-top: 10px;
+        width: 100%;
+        border-radius: 7px;
+        border: solid #1a01ff 2px;
+        background-color:rgb(253, 250, 246);
+        text-align: center;
+        padding: 3px;
+      } */
+    .table_end{
+      margin-top: 84%;
+      width: 100%;
+      border-radius: 7px;
+      border: solid #1a01ff 2px;
+      background-color:rgb(253, 250, 246);
+      text-align: center;
+      padding: 7px;
+    }
+    .table_end tr{
+      width: 100%;
+    }
+    .resu{
+      width: 20%;
+      margin-right: 5px;
+      border-radius: 7px;
+      border: solid #1a01ff 2px;
+      background-color:rgb(253, 250, 246);
+      text-align: center;
+    }
+    .table_end .val{
+      text-align: left;
+    }
+
+
+
+
+
+
+
+
+ .butt{
+     background: #f11a09;
+     padding: 5px;
+     font-size: 24px;
+     border-radius: 12px;
+ }
+
+ .b{
+     width: 30%;
+     margin: 15px;
+     padding: 5px 10px;
+ }
+ .bu{
+     width: 100%;
+     margin: 10px;
+     text-align: center;
+     align-content: center;
+ }
+ .x{
+     text-align: right;
+     color: #f20909;
+     background: none;
+     padding: 0 20px;
+ }
+ .popup,.popupN{
+     background-color: aquamarine; 
+     text-align: center;
+     margin-top: 15px;
+     width: auto;
+     background-image: url(images/im5\ \(3\).jpg);
+     align-items:center;
+     justify-content:space-between;
+     flex-wrap:wrap;
+     gap:10px;
+     align-items: center;
+     border: 1px solid rgb(3, 130, 11);
+     border-radius: 6px;
+     position: absolute;
+     transform: translate(-50%,-50%) scale(0.9);
+     color: #333;
+     visibility: hidden;
+     transition: transform 0.2s, top 0.2s;
+ }
+ .open-popup, .openN-popup{
+     border-radius: 10px;
+     visibility: visible;
+     margin-top: 20%;
+     transform: translate(-50%,-50%) scale(0.9);
+ }
+ .popup input,.popupN input{
+     text-align: center;
+     margin: 5px;
+     width: auto;
+     font-size: 20px;
+     text-align: center;
+     border-radius: 12px;
+ }
+
+
+
+.wrapper {
+  margin: 5px;
+  min-height: 190%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  text-align: center;
+  align-items: center;
+ }
+
+.aj{
+  width: 100%;
+  margin-right: 15px;
+  text-align: center;
+}
+.inner {
+  text-align: center;
+  align-content: center;
+  min-width: 100%;
+  margin: 10px;
+  background: url("../images/registration-form-2.jpg");
+ }
+.inner h3 {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #333;
+}
+form {
+  text-align: center;
+  width: auto;
+  margin: 5px;
+  padding-left: 45px;
+}
+
+.form-group {
+  width: 100%;
+  text-align: center;
+  display: flex;
+}
+
+.form-wrapper {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 17px;
+ }
+
+.form-control {
+  text-align: center;
+  margin: 3px;
+  border: 1px solid #ccc;
+  display: block;
+  width: 90%;
+  height: 40px;
+  padding: 0 20px;
+  border-radius: 20px;
+  background: none;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+ .button_Add{
+  position: absolute;
+  top: 85%;
+  left: 93%;
+  transform: translate(-50%,-50%);
+
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background-color: rgb(255, 181, 34);
+  color: white;
+}
+
+  

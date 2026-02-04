@@ -1,0 +1,78 @@
+
+.divbody{
+  border: #1a01ff 1px solid;
+  padding: 5px;
+  border-radius: 7px;
+  min-height: 100%;
+}
+header{
+    width: 100%;
+    color: rgb(1, 1, 255);
+    background-color:palegreen;
+    border-radius: 5px;
+    margin: 0px;
+    padding: 1px;
+    text-align: center;
+  
+  }
+  header img{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    margin: 0px;
+  
+  }
+  .table_chose{
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 7px;
+    text-align: center;
+    color: #1a01ff;
+  }
+  .inputosfbox{
+    width: 100%;
+    text-align: center;
+    padding: 4px;
+    border:#1a01ff  1px  solid;
+    border-radius: 7px;
+    margin: 2px;
+    border-bottom: #1a01ff 1px solid ;
+  }
+  .inputosfbox2{
+    width: 50%;
+    text-align: center;
+    padding: 4px;
+    border:#1a01ff  1px  solid;
+    border-radius: 5px;
+    margin: 2px;
+    border-bottom: #1a01ff 1px solid ;
+  }
+  .susubmit{
+    display: inline;
+    border:#1a01ff  1px  solid;
+    text-align: center;
+    padding: 4px;
+    border-radius: 5px;
+    width: 40%;
+  }
+  .date{
+    margin-top: 7px;
+    width: 100%;
+    border-radius: 7px;
+    color: white;
+    background-color: #1a01ff;
+    text-align: center;
+  }
+  .table_geed{
+
+    margin-top:  30%;
+    width: 100%;
+    border-radius: 7px;
+    color: white;
+    background-color: #1a01ff;
+    text-align: center;
+  } 
+  .head_table{
+    background-color: aquamarine;
+    color: rgb(5, 5, 5);
+  }
